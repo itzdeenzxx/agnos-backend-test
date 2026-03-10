@@ -1,0 +1,32 @@
+# Binaries
+bin/
+
+# Environment
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Documentation (not needed in image)
+docs/
+README.md
+
+# Tests (not needed in image)
+tests/
+
+# Docker files
+docker-compose.yml
+Dockerfile
+
+# Nginx config (mounted separately)
+nginx/
