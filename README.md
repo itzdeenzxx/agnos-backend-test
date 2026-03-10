@@ -13,7 +13,7 @@ When a patient is not found locally, the system fetches data from an external ho
 
 ## Architecture
 
-![Architecture Diagram](docs/images/architecture.png)
+![Architecture Diagram](docs/images/architecture.jpg)
 
 
 The system follows **Clean Architecture** with clear separation into layers:
@@ -26,7 +26,7 @@ The system follows **Clean Architecture** with clear separation into layers:
 | Client      | External API integration                           |
 | Middleware  | Auth, logging, rate limiting, recovery, tracing    |
 
-See [docs/architecture.md](docs/architecture.md) for detailed architecture documentation.
+See the [Complete Documentation (Google Docs)](https://docs.google.com/document/d/181iGegEcslZID5emt0lbaq9AkdGWz5Dp9e0Dmyw_A4Y/edit?usp=sharing) for detailed architecture documentation.
 
 ## Technology Stack
 
@@ -121,7 +121,7 @@ Interactive Swagger documentation is available at:
 http://localhost/swagger/index.html
 ```
 
-See [docs/api_spec.md](docs/api_spec.md) for full API specification.
+See the [Complete Documentation (Google Docs)](https://docs.google.com/document/d/181iGegEcslZID5emt0lbaq9AkdGWz5Dp9e0Dmyw_A4Y/edit?usp=sharing) for full API specification.
 
 ## Run Tests
 
@@ -151,7 +151,7 @@ agnos-backend/
 │   ├── utils/                      # JWT, password, validation, response, pagination
 │   └── router/                     # Route definitions
 ├── tests/                          # Unit tests with mocks
-├── docs/                           # Architecture, API spec, ER diagram, Swagger
+├── docs/                           # Swagger auto-generated files + images
 ├── nginx/nginx.conf                # Reverse proxy config
 ├── Dockerfile                      # Multi-stage Docker build
 ├── docker-compose.yml              # Full stack orchestration
@@ -193,7 +193,7 @@ The server handles SIGINT/SIGTERM signals and gracefully drains in-flight reques
 
 ## Database Schema
 
-See [docs/er_diagram.md](docs/er_diagram.md) for the full ER diagram and schema documentation.
+See the [Complete Documentation (Google Docs)](https://docs.google.com/document/d/181iGegEcslZID5emt0lbaq9AkdGWz5Dp9e0Dmyw_A4Y/edit?usp=sharing) for the full ER diagram and schema documentation.
 
 ## License
 
