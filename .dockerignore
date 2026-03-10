@@ -17,8 +17,7 @@ Thumbs.db
 .git/
 .gitignore
 
-# Documentation (not needed in image)
-docs/
+# Documentation
 README.md
 
 # Tests (not needed in image)
